@@ -1,10 +1,10 @@
-> **Implementation status — reviewed 2026-11-16:** The current source is a demonstration scaffold with two business endpoints. `/api/login` returns a fixed placeholder, not a verified JWT; database/model files are empty. Production and scalability statements below describe intended goals, not validated capabilities.
+> **Implementation status — reviewed 2026-12-04:** The current source is a demonstration scaffold with two business endpoints. `/api/login` returns a fixed placeholder, not a verified JWT; database/model files are empty. Authentication, database persistence, and production deployment hardening remain future implementation work.
 >
 > **Engineering evidence:** [API reference + cURL + security](docs/API.md) · [Measured local performance and limitations](docs/PERFORMANCE.md) · [Contract tests](tests/test_api.py) · [Contributing](CONTRIBUTING.md). Swagger runs at `/docs`; the real generated contract is `/openapi.json`.
 
 # Enterprise Backend System
 
-Production-ready backend API built with FastAPI, designed for high scalability and performance.
+FastAPI demonstration scaffold for exploring API routing, generated documentation, and contract testing.
 
 ---
 
@@ -26,13 +26,12 @@ An example of a successful JSON response from the root endpoint, demonstrating t
 
 ## Features
 
--   **JWT Authentication ready:** Secure user authentication and authorization.
--   **REST API structure:** Follows industry best practices for API design.
--   **Production-ready architecture:** Built for deployment in real-world environments.
--   **Database ready:** Designed for seamless integration with various databases.
--   **Scalable design:** Capable of handling increasing loads and data volumes.
--   **Clean code structure:** Emphasizes readability, maintainability, and modularity.
--   **High Performance:** Leverages FastAPI's asynchronous capabilities for speed.
+- **FastAPI routing:** A small example API with a demonstration login response.
+- **Interactive API documentation:** Swagger UI at `/docs` and an OpenAPI contract at `/openapi.json`.
+- **Contract tests:** Assertions for the current endpoint behavior in `tests/test_api.py`.
+- **Engineering notes:** API examples, a security scope description, and local performance observations in `docs/`.
+
+Verified authentication, database persistence, authorization, and production deployment hardening are future implementation work. The current login response contains a fixed demonstration token.
 
 ---
 
